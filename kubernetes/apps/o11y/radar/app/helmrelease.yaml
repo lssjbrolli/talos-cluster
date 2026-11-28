@@ -23,10 +23,17 @@ spec:
     image:
       repository: ghcr.io/skyhook-io/radar
       tag: 1.22.1@sha256:eb514b35381c6a6d4edbd3da3619431cd4e76fdbd3d8e1f2b8ef3f4e50f12fc2
+
     rbac:
       # Hubble relay isn't deployed yet (cilium hubble.enabled: false) - no traffic
       # map source to read. Flip to true once Hubble is enabled cluster-wide.
-      traffic: false
+      traffic: true
+      crdGroups:
+        all: true
+      # Additional CRD API groups for custom/unlisted CRDs
+      # Example: ["mycompany.io", "custom.example.com"]
+      additionalCrdGroups: []
+
     podSecurityContext:
       runAsNonRoot: true
       runAsUser: 568
@@ -111,9 +118,7 @@ spec:
 
     initContainers:
       - name: init-db
-        image:
-          repository: ghcr.io/home-operations/postgres-init
-          tag: 18.7.0@sha256:6d4cfa4b8d343eb6fa0de8dd9ec416a2007f346bb631fc8e246e1f39eee6c4aa
+        image: ghcr.io/home-operations/postgres-init:18.7.0@sha256:6d4cfa4b8d343eb6fa0de8dd9ec416a2007f346bb631fc8e246e1f39eee6c4aa
         securityContext:
           runAsNonRoot: true
           runAsUser: 568

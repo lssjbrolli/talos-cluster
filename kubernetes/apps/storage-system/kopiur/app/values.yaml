@@ -1,6 +1,8 @@
 ---
 # yaml-language-server: $schema=https://raw.githubusercontent.com/home-operations/kopiur/refs/heads/main/deploy/helm/kopiur/values.schema.json
 streamingLists: true
+maxConcurrentJobs: 2
+reconcileConcurrency: 4
 features:
   credentialProjection:
     enabled: true

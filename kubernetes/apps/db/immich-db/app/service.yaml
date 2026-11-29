@@ -3,6 +3,7 @@ apiVersion: v1
 kind: Service
 metadata:
   name: immich-db-lb
+  namespace: db
   annotations:
     lbipam.cilium.io/ips: 192.168.1.131
 spec:
@@ -13,5 +14,5 @@ spec:
       protocol: TCP
       targetPort: 5432
   selector:
-    cnpg.io/cluster: immich-db
+    cnpg.io/cluster: immich-db-cluster
     cnpg.io/instanceRole: primary

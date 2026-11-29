@@ -28,7 +28,7 @@ spec:
       PVC_NAME: "library"
       KOPIUR_SCHED: "H */12 * * *"
       KOPIUR_CAPACITY: 100Gi
-      KOPIUR_CACHE: 20Gi
+      KOPIUR_CACHE: 100Gi
   sourceRef:
     kind: GitRepository
     name: flux-system

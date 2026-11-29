@@ -59,10 +59,10 @@ spec:
                 enabled: false
             resources:
               requests:
-                memory: 1Gi
+                memory: 2Gi
                 cpu: 100m
               limits:
-                memory: 3Gi
+                memory: 4Gi
             securityContext:
               runAsNonRoot: false
               runAsUser: 568

@@ -4,8 +4,6 @@ metadata:
   name: &app rustfs
   namespace: flux-system
 spec:
-  components:
-    - "../../../../components/local"
   interval: 30m
   patches: []
   path: ./kubernetes/apps/storage-system/rustfs/app

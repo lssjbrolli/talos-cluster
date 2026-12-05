@@ -13,7 +13,7 @@ nodes:
   - host: "talos-controller"
     ip: "192.168.1.100"
     role: control-plane
-    schematicId: "0b3e1212f333c62122ed8f9a97ca7257a77708a7076fdbaded500b7babf3540e"
+    schematicId: "55229ebd9da3b7eefd544caa638dff361b78dfaf9403873439b135a48df57c65"
     secureboot: false
     data:
       installDisk: "/dev/sda"

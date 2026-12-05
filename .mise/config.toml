@@ -43,6 +43,7 @@ shell = "bash -euo pipefail -c"
 # talos/ only exist once rendered, and template/ is archived by tidy. Any other
 # top-level directory with a mise.toml becomes a project too.
 config_roots = ["*"]
+lockfile = true
 
 [settings]
 lockfile_platforms = ["linux-x64"]

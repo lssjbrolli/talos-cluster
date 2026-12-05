@@ -22,7 +22,7 @@ spec:
   values:
     image:
       repository: ghcr.io/skyhook-io/radar
-      tag: 1.22.1@sha256:eb514b35381c6a6d4edbd3da3619431cd4e76fdbd3d8e1f2b8ef3f4e50f12fc2
+      tag: 1.23.1@sha256:2d32004cdf0674ba9dd0590ff904eb6e4ccc9a725f4fb605ef208de2bd428bd9
 
     rbac:
       # Hubble relay isn't deployed yet (cilium hubble.enabled: false) - no traffic

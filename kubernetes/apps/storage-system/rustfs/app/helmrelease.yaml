@@ -104,8 +104,9 @@ spec:
 
     persistence:
       storage:
-        type: persistentVolumeClaim
-        existingClaim: rustfs-data
+        type: nfs
+        server: ${NFS_SERVER}
+        path: /storage/s3
       logs:
         type: persistentVolumeClaim
         size: 200Mi

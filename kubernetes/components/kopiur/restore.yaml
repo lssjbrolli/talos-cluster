@@ -12,7 +12,7 @@ spec:
   source:
     fromPolicy:
       name: ${APP}
-      offset: 0
+      offset: ${SNAPSHOT_OFFSET:=0}
   mover:
     cache:
       capacity: ${KOPIUR_CACHE:=2Gi}

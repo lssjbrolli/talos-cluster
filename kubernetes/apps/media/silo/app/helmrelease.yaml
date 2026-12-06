@@ -19,26 +19,11 @@ spec:
         strategy: Recreate
         annotations:
           reloader.stakater.com/auto: "true"
-        initContainers:
-          prepare-run:
-            image:
-              repository: busybox
-              tag: 1.37.0
-            command: ["/bin/chmod", "0777", "/run"]
-            securityContext:
-              runAsUser: 0
-              runAsGroup: 0
-              allowPrivilegeEscalation: false
-              seccompProfile:
-                type: RuntimeDefault
-              capabilities:
-                drop:
-                  - "ALL"
         containers:
           main:
             image:
               repository: ghcr.io/silo-server/silo-server
-              tag: build-3332@sha256:d145c63d28fcc596704d0f9f78eff9ac1250554cca3de2d88db5d7ec9f6e036f
+              tag: latest@sha256:d920c2ee664ce8094580f562d907888fb4e542cc5ce492ea1386d20213202f20
             securityContext:
               runAsNonRoot: true
               runAsUser: 568
@@ -59,8 +44,6 @@ spec:
             env:
               - name: TZ
                 value: ${TIMEZONE}
-              - name: S6_YES_I_WANT_A_WORLD_WRITABLE_RUN_BECAUSE_KUBERNETES
-                value: "1"
               - name: MODE
                 value: integrated
               # Keep the container listeners fixed. PORT and JF_PORT in .env are
@@ -144,7 +127,3 @@ spec:
       data:
         type: persistentVolumeClaim
         existingClaim: silo-data
-      run:
-        type: emptyDir
-        globalMounts:
-          - path: /run

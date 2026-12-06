@@ -4,8 +4,6 @@ metadata:
   name: &app ctcadmin
   namespace: flux-system
 spec:
-  components:
-    - "../../../../components/local"
   interval: 30m
   patches: []
   path: ./kubernetes/apps/kube-apps/ctcadmin/app
@@ -21,7 +19,6 @@ spec:
     substitute:
       APP: *app
       NS: kube-apps
-      VOLUME: ctcadmin
   sourceRef:
     kind: GitRepository
     name: flux-system

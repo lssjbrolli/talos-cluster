@@ -89,5 +89,6 @@ spec:
         globalMounts:
           - path: /Transcode
       data:
-        type: persistentVolumeClaim
-        existingClaim: plex-data
+        type: nfs
+        server: ${NFS_SERVER}
+        path: /storage/media

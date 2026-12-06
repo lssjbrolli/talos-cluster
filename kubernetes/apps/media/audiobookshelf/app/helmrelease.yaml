@@ -94,5 +94,6 @@ spec:
       tmp:
         type: emptyDir
       media:
-        type: persistentVolumeClaim
-        existingClaim: audiobookshelf-data
+        type: nfs
+        server: ${NFS_SERVER}
+        path: /storage/media

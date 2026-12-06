@@ -218,8 +218,9 @@ spec:
             qbt:
               - path: /config
       media:
-        type: persistentVolumeClaim
-        existingClaim: qbittorrent-data
+        type: nfs
+        server: ${NFS_SERVER}
+        path: /storage/media
         advancedMounts:
           main:
             qbt:

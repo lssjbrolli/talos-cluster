@@ -86,5 +86,6 @@ spec:
         type: persistentVolumeClaim
         existingClaim: bindery-config
       media:
-        type: persistentVolumeClaim
-        existingClaim: bindery-data
+        type: nfs
+        server: ${NFS_SERVER}
+        path: /storage/media

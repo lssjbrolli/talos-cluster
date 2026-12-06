@@ -6,7 +6,6 @@ metadata:
 spec:
   components:
     - "../../../../components/kopiur"
-    - "../../../../components/local"
   interval: 30m
   patches: []
   path: ./kubernetes/apps/kube-apps/filebrowser/app
@@ -26,7 +25,6 @@ spec:
       NS: kube-apps
       KOPIUR_CAPACITY: 200Mi
       KOPIUR_SCHED: "H 0 * * 6"
-      VOLUME: media
   sourceRef:
     kind: GitRepository
     name: flux-system

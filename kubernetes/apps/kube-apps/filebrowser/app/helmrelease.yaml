@@ -67,5 +67,6 @@ spec:
         type: persistentVolumeClaim
         existingClaim: filebrowser-config
       data:
-        type: persistentVolumeClaim
-        existingClaim: filebrowser-data
+        type: nfs
+        server: ${NFS_SERVER}
+        path: /storage/media

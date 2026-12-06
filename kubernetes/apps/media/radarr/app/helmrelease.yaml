@@ -114,7 +114,8 @@ spec:
         type: persistentVolumeClaim
         existingClaim: radarr-config
       media:
-        type: persistentVolumeClaim
-        existingClaim: radarr-data
+        type: nfs
+        server: ${NFS_SERVER}
+        path: /storage/media
       tmp:
         type: emptyDir

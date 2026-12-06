@@ -82,8 +82,9 @@ spec:
                 subPath: data
 
       games:
-        type: persistentVolumeClaim
-        existingClaim: ownfoil-data
+        type: nfs
+        server: ${NFS_SERVER}
+        path: /storage/media
         advancedMounts:
           main:
             main:

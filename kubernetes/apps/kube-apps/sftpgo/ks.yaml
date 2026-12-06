@@ -4,8 +4,6 @@ metadata:
   name: &app sftpgo
   namespace: flux-system
 spec:
-  components:
-    - "../../../../components/local"
   interval: 30m
   patches: []
   path: ./kubernetes/apps/kube-apps/sftpgo/app
@@ -23,7 +21,6 @@ spec:
     substitute:
       APP: *app
       NS: kube-apps
-      VOLUME: media
   sourceRef:
     kind: GitRepository
     name: flux-system

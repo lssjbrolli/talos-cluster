@@ -69,5 +69,6 @@ spec:
           - path: /config/config.js
             subPath: config.js
       media:
-        type: persistentVolumeClaim
-        existingClaim: cross-seed-data
+        type: nfs
+        server: ${NFS_SERVER}
+        path: /storage/media

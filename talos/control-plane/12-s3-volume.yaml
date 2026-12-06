@@ -1,9 +1,0 @@
-apiVersion: v1alpha1
-kind: ExternalVolumeConfig
-name: s3
-filesystemType: virtiofs
-mount:
-  readOnly: false
-  disableAccessTime: true
-  virtiofs:
-    tag: s3

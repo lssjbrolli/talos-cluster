@@ -113,5 +113,6 @@ spec:
         type: persistentVolumeClaim
         existingClaim: sonarr-config
       media:
-        type: persistentVolumeClaim
-        existingClaim: sonarr-data
+        type: nfs
+        server: ${NFS_SERVER}
+        path: /storage/media

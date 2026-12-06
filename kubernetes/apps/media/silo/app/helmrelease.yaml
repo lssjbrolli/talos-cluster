@@ -19,6 +19,21 @@ spec:
         strategy: Recreate
         annotations:
           reloader.stakater.com/auto: "true"
+        initContainers:
+          prepare-run:
+            image:
+              repository: busybox
+              tag: 1.37.0
+            command: ["/bin/chmod", "0777", "/run"]
+            securityContext:
+              runAsUser: 0
+              runAsGroup: 0
+              allowPrivilegeEscalation: false
+              seccompProfile:
+                type: RuntimeDefault
+              capabilities:
+                drop:
+                  - "ALL"
         containers:
           main:
             image:

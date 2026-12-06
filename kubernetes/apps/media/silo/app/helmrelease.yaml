@@ -129,3 +129,7 @@ spec:
       data:
         type: persistentVolumeClaim
         existingClaim: silo-data
+      run:
+        type: emptyDir
+        globalMounts:
+          - path: /run

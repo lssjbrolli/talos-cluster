@@ -83,7 +83,7 @@ server:
               port: 2283
 
 machine-learning:
-  enabled: false
+  enabled: true
   persistence:
     cache:
       enabled: true

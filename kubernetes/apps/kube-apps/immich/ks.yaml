@@ -29,7 +29,7 @@ spec:
       KOPIUR_SCHED: "H */12 * * *"
       KOPIUR_CAPACITY: 100Gi
       KOPIUR_CACHE: 100Gi
-      SNAPSHOT_OFFSET: "3"
+      # SNAPSHOT_OFFSET: "3"
   sourceRef:
     kind: GitRepository
     name: flux-system

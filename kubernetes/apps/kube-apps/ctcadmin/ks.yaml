@@ -14,6 +14,8 @@ spec:
       namespace: db
   postBuild:
     substituteFrom:
+      - name: cluster-secrets
+        kind: Secret
       - name: cluster-config
         kind: ConfigMap
     substitute:

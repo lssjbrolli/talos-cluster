@@ -12,93 +12,105 @@ kind: Secret
 metadata:
   name: cluster-secrets
   namespace: cert-manager
-data:
-  SECRET_DOMAIN: c2VnYW5ldC5vcmc=
+stringData:
+  SECRET_DOMAIN: example.com
+  NFS_SERVER: "127.0.0.1"
 ---
 apiVersion: v1
 kind: Secret
 metadata:
   name: cluster-secrets
   namespace: db
-data:
-  SECRET_DOMAIN: c2VnYW5ldC5vcmc=
+stringData:
+  SECRET_DOMAIN: example.com
+  NFS_SERVER: "127.0.0.1"
 ---
 apiVersion: v1
 kind: Secret
 metadata:
   name: cluster-secrets
   namespace: default
-data:
-  SECRET_DOMAIN: c2VnYW5ldC5vcmc=
+stringData:
+  SECRET_DOMAIN: example.com
+  NFS_SERVER: "127.0.0.1"
 ---
 apiVersion: v1
 kind: Secret
 metadata:
   name: cluster-secrets
   namespace: flux-system
-data:
-  SECRET_DOMAIN: c2VnYW5ldC5vcmc=
+stringData:
+  SECRET_DOMAIN: example.com
+  NFS_SERVER: "127.0.0.1"
 ---
 apiVersion: v1
 kind: Secret
 metadata:
   name: cluster-secrets
   namespace: games
-data:
-  SECRET_DOMAIN: c2VnYW5ldC5vcmc=
+stringData:
+  SECRET_DOMAIN: example.com
+  NFS_SERVER: "127.0.0.1"
 ---
 apiVersion: v1
 kind: Secret
 metadata:
   name: cluster-secrets
   namespace: home
-data:
-  SECRET_DOMAIN: c2VnYW5ldC5vcmc=
+stringData:
+  SECRET_DOMAIN: example.com
+  NFS_SERVER: "127.0.0.1"
 ---
 apiVersion: v1
 kind: Secret
 metadata:
   name: cluster-secrets
   namespace: kube-apps
-data:
-  SECRET_DOMAIN: c2VnYW5ldC5vcmc=
+stringData:
+  SECRET_DOMAIN: example.com
+  NFS_SERVER: "127.0.0.1"
 ---
 apiVersion: v1
 kind: Secret
 metadata:
   name: cluster-secrets
   namespace: kube-system
-data:
-  SECRET_DOMAIN: c2VnYW5ldC5vcmc=
+stringData:
+  SECRET_DOMAIN: example.com
+  NFS_SERVER: "127.0.0.1"
 ---
 apiVersion: v1
 kind: Secret
 metadata:
   name: cluster-secrets
   namespace: media
-data:
-  SECRET_DOMAIN: c2VnYW5ldC5vcmc=
+stringData:
+  SECRET_DOMAIN: example.com
+  NFS_SERVER: "127.0.0.1"
 ---
 apiVersion: v1
 kind: Secret
 metadata:
   name: cluster-secrets
   namespace: network
-data:
-  SECRET_DOMAIN: c2VnYW5ldC5vcmc=
+stringData:
+  SECRET_DOMAIN: example.com
+  NFS_SERVER: "127.0.0.1"
 ---
 apiVersion: v1
 kind: Secret
 metadata:
   name: cluster-secrets
   namespace: o11y
-data:
-  SECRET_DOMAIN: c2VnYW5ldC5vcmc=
+stringData:
+  SECRET_DOMAIN: example.com
+  NFS_SERVER: "127.0.0.1"
 ---
 apiVersion: v1
 kind: Secret
 metadata:
   name: cluster-secrets
   namespace: storage-system
-data:
-  SECRET_DOMAIN: c2VnYW5ldC5vcmc=
+stringData:
+  SECRET_DOMAIN: example.com
+  NFS_SERVER: "127.0.0.1"

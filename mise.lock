@@ -35,15 +35,15 @@ url = "https://github.com/cloudflare/cloudflared/releases/download/2026.12.0/clo
 url_api = "https://api.github.com/repos/cloudflare/cloudflared/releases/assets/827675516"
 
 [[tools.flux2]]
-version = "2.10.1"
+version = "2.10.2"
 backend = "aqua:fluxcd/flux2"
-specifiers = ["2.10.1"]
+specifiers = ["2.10.2"]
 
 [tools.flux2."platforms.linux-x64"]
-checksum = "sha256:967365ff84aabc97871827ff33713ef0c09f62dd83c18759e3a5e39adcea9285"
-checksum_source = "mise-versions"
-url = "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/fluxcd/flux2/releases/assets/771871002"
+checksum = "sha256:bb8d4e122bbd22224ecbbd519e0ef65d74e2468410f4293ad56926d1db769544"
+url = "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/fluxcd/flux2/releases/assets/860545804"
+provenance = "cosign"
 
 [[tools."github:oxc-project/oxc"]]
 version = "0.82.0"
@@ -91,13 +91,13 @@ checksum = "sha256:6cdf79e68da335e67f615c89c9ff090ff4733dbfef5ee8fd5f93ffbdd7460
 url = "https://get.helm.sh/helm-v4.3.3-linux-amd64.tar.gz"
 
 [[tools.helmfile]]
-version = "1.8.7"
+version = "1.9.0"
 backend = "packslip:github.com/helmfile/helmfile"
-specifiers = ["1.8.7"]
+specifiers = ["1.9.0"]
 
 [tools.helmfile."platforms.linux-x64"]
-checksum = "sha256:33ce9d7507fb631a59361fb78878e48050932326f26b8a1e3946d774b6623bc2"
-url = "https://github.com/helmfile/helmfile/releases/download/v1.8.7/helmfile_1.8.7_linux_amd64.tar.gz"
+checksum = "sha256:8508bb7791ec5e934810f41f5d4919677819723499153245d182294c103ba563"
+url = "https://github.com/helmfile/helmfile/releases/download/v1.9.0/helmfile_1.9.0_linux_amd64.tar.gz"
 signer = "sigstore-oidc:https://github.com/helmfile/helmfile/.github/workflows/releaser.yaml"
 repository_ids = { repository = "474521466" }
 

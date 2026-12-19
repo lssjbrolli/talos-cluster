@@ -7,6 +7,7 @@ config:
   publicUrl: https://{{ .Release.Name }}.${SECRET_DOMAIN}
   verifyImages: true
   logLevel: warn
+  supply: "../../../../../offline-inputs.yaml"
 secret:
   existingSecret: konflate
 httpRoute:

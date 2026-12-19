@@ -8,6 +8,11 @@ spec:
   chartRef:
     kind: OCIRepository
     name: immich
+  install:
+    disableSchemaValidation: true
+  upgrade:
+    cleanupOnFail: true
+    disableSchemaValidation: true
   valuesFrom:
     - kind: ConfigMap
       name: immich

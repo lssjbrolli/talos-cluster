@@ -6,7 +6,7 @@ stringData:
   username: ENC[AES256_GCM,data:4gnkbGv37xA=,iv:vlZOkeUarGjBrKVnxFfuw1DA5hsXhQkR9jTJ2dU1F/I=,tag:Ab+AtoOrALWlT45+k1jnwA==,type:str]
   password: ENC[AES256_GCM,data:g7V/tmrhWryXJI4m,iv:4N3mw8B3/uFXBTBrp5QLvjswaRggbgTHN4cZnHW3Uf8=,tag:Yq+K+W2skDhej5ZU5GFNRg==,type:str]
   server: ENC[AES256_GCM,data:AEloOdlPuyfrELKxJ5uK,iv:6AkRgtzn4bVzya8U2727bGgRUh1ZAzinF1KGzeEehWs=,tag:Ko88DwW0DR15/AyiujV44Q==,type:str]
-  wg: ENC[AES256_GCM,data:B82q+K68Yp3su4wxs5Dj0PTYDPhPVjxGjtAWlAGrRdxWHkWUCcDJ0vERkBuZJAi1Qdw6/4tbQDxOykPT3MRmFUIgGM+yFxY+osH8Tp0a7SFGfFR4Gj+RWLn5u8negchlNbwwIWln4NVoSLym9urEWQ85RJV4f9YHeG9ngA0in/mA05k6J4/+sniAMGaIx2cSI233rg1Q9l+rVxeXqhMk1wkOX39mcCxufQqgcqeflSe/j9BpPj/nvYDArgspGMlPOBWpl4rtdUhc9Lzes9G/jEW1tCIbBxUZPi4Nmhw7e2X4lA14CEwjP4/x/IYbiT4V3b4m8RS/B5M=,iv:ousRAD09A1SzWHMby7u3uYm6G/71dbQkoDja/GZYAp0=,tag:sXntbc6heMqCIKs4nUJ4iw==,type:str]
+  wg: ENC[AES256_GCM,data:jBeHFvtxQnWVCSEF5fmlxO15e8RNHBnODmEKvupbZQXGuWnM0Jja8l94v35ehygVH65Twv9eYuoR/TmraJPa4qjJhAvtYvLI6yXcDKvtKqOgkbadJPgfirspLDZx6pNN0VFHeqZHOF9EUsUEh+zVkPAwlsgwF8VigD1CfIJC+aGB2+S9KeCuA6XnPTTTjzqwNt+RE8kfX0V8FttmjxhU2S+3uAaFElyDCUXdBKN3ARRbrK9EnfAJKgp0CK100aQvIJyHRFNKlUog3PlUgfgTdNKe1v+Tx5UvvNEk6qZfDpxs0OVRso7Tbbk5l2F/qXUMM5CI1glk2Ig=,iv:WD0X7L75kmSIniKwW75xy7QvfJKSnvARlBJYiApkGwY=,tag:JzlyjjuLeYXlUHdY792MXA==,type:str]
 sops:
   age:
     - enc: |
@@ -19,7 +19,7 @@ sops:
         -----END AGE ENCRYPTED FILE-----
       recipient: age1k5cr4cvs4atdm3gse77vq4glnv9q49gq5wl49p9806gfyfld7p3setz3tw
   encrypted_regex: ^(data|stringData)$
-  lastmodified: "2026-12-08T20:20:43Z"
-  mac: ENC[AES256_GCM,data:pAe7jbcjorF2ytDj3Mdgx7FgWtxvgtf/cLZJDKreutTRX+Yp780ERPa1zryZD3GdueM0kLH1JVvUbDMeeyrCEog4C8Ae7DQzBVwqHyef5lRVcFH7qyhenTj56po/wTvVddZzQE0qV7/Paaiw+uteAq4iQ91yeNwA21++NyIPxTQ=,iv:j0nGyXDZbHO5CFlZlabD1jW53MWsxAFjKSWihazyxXU=,tag:2oLBVe6q/MrTyl/rb90KDw==,type:str]
+  lastmodified: "2026-12-20T13:49:40Z"
+  mac: ENC[AES256_GCM,data:rAafuf2ZZyhZE/Lvb9OXbT24eSTz2Yfryqd7oyA/Wbid82OW7jyhhKelPq3vWhUBvvUNhogHb0uOw8G0hnYDQjCiHDVf59y5RJTbD/fgPDI3/R2KaRRtjbFgcrkj+YsyU967ojvzVlJMssMKQk+uwD9gOIqhPoHqnW8jNwhQ+PY=,iv:pzYAy4yBsBDBEoTy8V0TEWRYk/3odd0x+dUGqK3RK/o=,tag:iXd5qQu7PPJff7WVnhmlKw==,type:str]
   mac_only_encrypted: true
   version: 3.13.3

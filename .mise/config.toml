@@ -50,4 +50,6 @@ lockfile_platforms = ["linux-x64"]
 task.quiet = true
 
 [hooks]
+enter = { shell = "zsh", script = "source <(kubectl completion zsh)" }
 postinstall = "lefthook install"
+

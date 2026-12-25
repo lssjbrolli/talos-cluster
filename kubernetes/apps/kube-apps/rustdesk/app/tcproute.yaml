@@ -55,9 +55,9 @@ spec:
   parentRefs:
     - name: internal
       namespace: network
-      sectionName: rd-tcp-relay
+      sectionName: rd-ws
   rules:
     - backendRefs:
-        - name: rustdesk-rd-relay
+        - name: rustdesk-rd-server
           namespace: kube-apps
           port: 21118

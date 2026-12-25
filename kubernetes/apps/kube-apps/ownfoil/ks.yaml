@@ -24,6 +24,7 @@ spec:
       APP: *app
       NS: kube-apps
       KOPIUR_SCHED: "H */12 * * *"
+      KOPIUR_CAPACITY: 2Gi
   sourceRef:
     kind: GitRepository
     name: flux-system

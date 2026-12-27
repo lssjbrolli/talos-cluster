@@ -7,6 +7,11 @@ spec:
     kind: OCIRepository
     name: authelia
   interval: 1h
+  install:
+    disableSchemaValidation: true
+  upgrade:
+    cleanupOnFail: true
+    disableSchemaValidation: true
   values:
     configMap:
       theme: auto
